@@ -1,0 +1,13 @@
+:root {
+    --color-desktop: #F8F9F8;
+    --color-text: #1B4332;
+    --color-text2: #333;
+    --color-button: #FF7F11;
+}
+
+body { margin: 0; font-family: serif; background: #F8F9F8; }
+
+.main {
+    color: var(--color-text);
+    background-color: var(--color-desktop);
+}
